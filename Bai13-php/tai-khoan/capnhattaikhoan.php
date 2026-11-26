@@ -85,20 +85,22 @@
                 !empty($sdt)
                 ){
                 //người dùng nhập đủ thông tin
-                $sql = "UPDATE `nguoi_dung` SET `ten_dang_nhap`='$tenDangNhap',
+                $sql = "UPDATE `nguoi_dung` 
+                SET `ten_dang_nhap`='$tenDangNhap',
                 `mat_khau`='$matKhau',
                 `email`='$email',
                 `ho_ten`='$hoten',
                 `ngay_sinh`='$ngaysinh',
                 `so_dien_thoai`='$sdt',
-                `gioi_tinh`='$gioitinh' WHERE  id='$id'";
+                `gioi_tinh`='$gioitinh' 
+                WHERE  id='$id'";
                 
                 $result = mysqli_query($conn,$sql);
 
                 if($result){
                     header("Location: index.php?page_layout=taikhoan");
                 }else{
-                    echo "Thêm người dùng thất bại!";
+                    echo "Cập nhật tài khoản thất bại!";
                 }
             }
             else{

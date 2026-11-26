@@ -38,8 +38,9 @@
             <ul>
                 <li><a href="index.php?page_layout=trangchu">Trang chủ</a></li>
                 <li><a href="index.php?page_layout=taikhoan">Tài khoản</a></li>
-                <li><a href="index.php?page_layout=danhmuc">Danh mục</a></li>
+                <li><a href="index.php?page_layout=theloai">Thể loại</a></li>
                 <li><a href="index.php?page_layout=phim">Phim</a></li>
+                <li><a href="index.php?page_layout=daodien">Đạo diễn</a></li>
             </ul>
         </nav>
     </header>
@@ -51,6 +52,8 @@
                 case 'trangchu':
                     include 'trangchu.php';
                     break;
+
+
                 case 'taikhoan':
                     include 'tai-khoan/taikhoan.php';
                     break;
@@ -63,9 +66,22 @@
                 case 'xoataikhoan':
                     include 'tai-khoan/xoataikhoan.php';
                     break;
-                case 'danhmuc':
-                    include 'danhmuc.php';
+
+
+                case 'theloai':
+                    include 'the-loai/theloai.php';
                     break;
+                case 'themtheloai':
+                    include 'the-loai/themtheloai.php';
+                    break;
+                case 'capnhattheloai':
+                    include 'the-loai/capnhattheloai.php';
+                    break;
+                case 'xoatheloai':
+                    include 'the-loai/xoatheloai.php';
+                    break;
+
+
                 case 'phim':
                     include 'phim/phim.php';
                     break;
@@ -77,6 +93,20 @@
                     break;
                 case 'xoaphim':
                     include 'phim/xoaphim.php';
+                    break;
+
+
+                case 'daodien':
+                    include 'dao-dien/daodien.php';
+                    break;
+                case 'themdaodien':
+                    include 'dao-dien/themdaodien.php';
+                    break;
+                case 'capnhatdaodien':
+                    include 'dao-dien/capnhatdaodien.php';
+                    break;
+                case 'xoadaodien':
+                    include 'dao-dien/xoadaodien.php';
                     break;
             }
         }

@@ -5,92 +5,89 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        .khung {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
+        .ttk{
+            background-color:aqua;
+            padding: 5px;
+            border :1px solid white;
         }
-        .phim {
-            display: flex;
-            background-color: grey;
-            width: 50%;
-            border-radius:20px;
-            margin: 10px 0;
-
+        .ttk:hover{
+            border :1px solid black;
         }
-        .poster{
-            background-color: yellow;
-            width: 48%;
-            margin: 1%;
-            border-radius:15px;
-        }
-        .thong-tin{
-            width: 50%;
-        }
-        .cn-x{
-            display: flex;
-            height: 10%;
-            align-items: center;
-            justify-content: space-between;
-        }
-        h1, h2{
-            text-align: center;
+        table{
+            margin:5px;
+            text-align:center;
         }
         .capnhat{
-            background-color: white;
+            background-color:green;
             border :1px solid white;
-            color:black;
         }
         .capnhat:hover{
             border :1px solid black;
         }
+        .xoa{
+            background-color:red;
+            border :1px solid white;
+        }
         .xoa:hover{
             border :1px solid black;
-        }
-        .xoa{
-            background-color: silver;
-            border :1px solid silver;
-            color:black;
         }
         
     </style>
 </head>
 <body>
-    <h1>Danh sách phim</h1>
+    <h1>Tài khoản</h1>
+    <a class="ttk" href="index.php?page_layout=themphim">Thêm phim</a>
     <?php
-        $sql = "SELECT phim.*, dao_dien.ho_ten AS ten_dao_dien
-        FROM phim
-        JOIN dao_dien ON phim.dao_dien_id = dao_dien.id";
-
+        $sql = "SELECT p.id AS phim_id, p.*, dd.ho_ten, tl.ten_the_loai from phim p
+        join dao_dien dd
+        on p.dao_dien_id = dd.id
+        JOIN phim_the_loai ptl 
+        on p.id = ptl.phim_id
+        join the_loai tl
+        on tl.id = ptl.the_loai_id
+        ";
         $result = mysqli_query($conn,$sql);
     ?>
-    <div class="khung">
-    <!-- phải có phần này -->
-    <?php
+    
+    <table border>
+        <tr>
+            <th>ID</th>
+            <th>Tên phim</th>
+            <th>Quốc gia</th>
+            <th>Thể loại</th>
+            <th>Đạo diễn</th>
+            <th>Năm</th>
+            <th>Độ tuổi</th>
+            <th>Mô tả</th>
+            <th>Trailer</th>
+            <th>Poster</th>
+            <th>Chức năng</th>
+        </tr>
+        <?php
             while($row = mysqli_fetch_assoc($result))
                 {
         ?>
-    <div class="phim">
-        <div class="poster">
-            <img src="" alt="Đây là ảnh">
-        </div>
-        <div class="thong-tin">
-            <h2><?php echo $row['ten_phim'] ?></h2>
-            <p>Quốc gia: <?php echo $row['quoc_gia'] ?></p> 
-            <p>Đạo diễn: <?php echo $row['ten_dao_dien'] ?></p>
-            <p>Năm sản xuất: <?php echo $row['nam'] ?></p>
-            <div class="cn-x">
-                <p>Độ tuổi: <?php echo $row['do_tuoi'] ?></p>
-                <a class="capnhat" href="index.php?page_layout=capnhatphim&id=<?php echo $row['id']?>">Cập nhật phim</a>
+        <!-- kẹp giữa 2 đoạn php -->
+        <tr>
+            <td><?php echo $row['id'] ?></td>
+            <td><?php echo $row['ten_phim'] ?></td>
+            <td><?php echo $row['quoc_gia'] ?></td>
+            <td><?php echo $row['ten_the_loai'] ?></td>
+            <td><?php echo $row['ho_ten'] ?></td>
+            <td><?php echo $row['nam'] ?></td>
+            <td><?php echo $row['do_tuoi'] ?></td>
+            <td><?php echo $row['mo_ta'] ?></td>
+            <td><?php echo $row['trailer'] ?></td>
+            <td><?php echo $row['poster_url'] ?></td>
+            <td>
+                <a class="capnhat" href="index.php?page_layout=capnhatphim&id=<?php echo $row['id']?>">Cập nhật</a>
                 <a class="xoa" href="index.php?page_layout=xoaphim&id=<?php echo $row['id']?>">Xóa</a>
-            </div>
-            <p>Mô tả: <?php echo $row['mo_ta'] ?></p>
-        </div>
-    </div>
-    <!-- đóng ngoặc nhọn của phía trên -->
-    <?php
+            </td>
+        </tr>
+        <!-- dấu đóng ngoặc của phía trên -->
+        <?php
             }
         ?>
-    </div>
+    </table>
 </body>
 </html>

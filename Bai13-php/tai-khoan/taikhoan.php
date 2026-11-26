@@ -8,7 +8,10 @@
         .ttk{
             background-color:aqua;
             padding: 5px;
-            
+            border :1px solid white;
+        }
+        .ttk:hover{
+            border :1px solid black;
         }
         table{
             margin:5px;
@@ -16,10 +19,19 @@
         }
         .capnhat{
             background-color:green;
+            border :1px solid white;
+        }
+        .capnhat:hover{
+            border :1px solid black;
         }
         .xoa{
             background-color:red;
+            border :1px solid white;
         }
+        .xoa:hover{
+            border :1px solid black;
+        }
+        
     </style>
 </head>
 <body>
