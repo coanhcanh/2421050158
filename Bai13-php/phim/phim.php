@@ -35,7 +35,7 @@
     </style>
 </head>
 <body>
-    <h1>Tài khoản</h1>
+    <h1>Phim</h1>
     <a class="ttk" href="index.php?page_layout=themphim">Thêm phim</a>
     <?php
         $sql = "SELECT p.id AS phim_id, p.*, dd.ho_ten, tl.ten_the_loai from phim p
@@ -78,7 +78,7 @@
             <td><?php echo $row['do_tuoi'] ?></td>
             <td><?php echo $row['mo_ta'] ?></td>
             <td><?php echo $row['trailer'] ?></td>
-            <td><?php echo $row['poster_url'] ?></td>
+            <td><img src="<?php echo $row['poster_url'] ?>" width="100"></td>
             <td>
                 <a class="capnhat" href="index.php?page_layout=capnhatphim&id=<?php echo $row['id']?>">Cập nhật</a>
                 <a class="xoa" href="index.php?page_layout=xoaphim&id=<?php echo $row['id']?>">Xóa</a>
