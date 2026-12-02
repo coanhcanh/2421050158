@@ -157,7 +157,7 @@ var danhSachPhim=[
 {
     theLoai:4,
     id:5,
-    ten:"",
+    ten:"COLONY",
     thoiLuong:15,
     banner:"anh/theLoai4/poster5.webp",
     trailer:"https://www.youtube.com/embed/ZQl1hT5y6fw?si=4pMBJmF6IyF0FgkN",

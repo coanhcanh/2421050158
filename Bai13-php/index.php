@@ -41,6 +41,7 @@
                 <li><a href="index.php?page_layout=theloai">Thể loại</a></li>
                 <li><a href="index.php?page_layout=phim">Phim</a></li>
                 <li><a href="index.php?page_layout=daodien">Đạo diễn</a></li>
+                <li><a href="index.php?page_layout=dangxuat">Đăng xuất</a></li>
             </ul>
         </nav>
     </header>
@@ -107,6 +108,11 @@
                     break;
                 case 'xoadaodien':
                     include 'dao-dien/xoadaodien.php';
+                    break;
+
+                case 'dangxuat':
+                    session_destroy();
+                    header('location: dangnhap.php');
                     break;
             }
         }
