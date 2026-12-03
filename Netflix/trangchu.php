@@ -47,10 +47,10 @@ include 'connect.php';
         ?>
         
             <div class="the-loai">
-                <div class="ten-the-loai">
+                <div >
                     <h2><?php echo $theLoai['ten_the_loai'] ?></h2>
                 </div>
-                <div class="danh-sach-phim">
+                <div class="danh-sach-the-loai">
                     <div class="phim">
                         <?php
                         if(!empty($phim['poster_url'])) {
@@ -60,8 +60,9 @@ include 'connect.php';
                             $url = "../Bai13-php/upload/notfound.jpg";
                         }
                         ?>
-                        <img src="<?php echo $url ?>" alt="" width="300px">
-                        <p><?php echo $phim['ten_phim'] ?></p>
+                        <a href="index.php?page_layout=chitietphim&id=<?php echo $phim['id']?>">
+                        <img class="phim-poster" src="<?php echo $url ?>" alt="">
+                        </a>
                         
                     </div>
                 </div>
