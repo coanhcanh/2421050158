@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 để trình duyệt xử lý theo chuẩn hiện đại. -->
+<html lang="vi">
+<!-- lang="vi" khai báo ngôn ngữ chính là tiếng Việt, hữu ích cho SEO và trình đọc màn hình. -->
+<head>
+  <!-- UTF-8 giúp hiển thị tiếng Việt có dấu chính xác. -->
+  <meta charset="UTF-8">
+
+  <!-- Thiết lập viewport để trang co giãn phù hợp điện thoại/tablet. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tiêu đề xuất hiện trên tab trình duyệt. -->
+  <title>Trang minh họa HTML</title>
+
+  <!-- Nạp stylesheet ngoài; CSS chịu trách nhiệm trình bày giao diện. -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- defer: tải JS song song và thực thi sau khi HTML được phân tích xong. -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- header: vùng đầu trang, thường chứa logo/tiêu đề. -->
+  <header class="site-header">
+    <h1>Sổ tay HTML</h1>
+
+    <!-- nav: khu vực tập hợp liên kết điều hướng chính. -->
+    <nav aria-label="Điều hướng chính">
+      <!-- ul: danh sách không thứ tự; li: từng mục; a: liên kết. -->
+      <ul>
+        <li><a href="#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="#the-html">Các thẻ</a></li>
+        <li><a href="#form-demo">Form</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- main: nội dung chính của trang; thông thường chỉ có một main. -->
+  <main>
+    <!-- section: nhóm nội dung cùng chủ đề; nên có tiêu đề. -->
+    <section id="gioi-thieu">
+      <h2>HTML là gì?</h2>
+
+      <!-- p: đoạn văn. strong: nhấn mạnh ý nghĩa quan trọng. -->
+      <p><strong>HTML</strong> dùng để mô tả cấu trúc và nội dung trang web.</p>
+
+      <!-- figure: nhóm ảnh/minh họa và chú thích đi cùng. -->
+      <figure>
+        <!-- img là phần tử rỗng; alt mô tả ảnh cho người không xem được ảnh. -->
+        <img src="images/example.jpg" alt="Ảnh minh họa trang web" width="320" height="180">
+
+        <!-- figcaption: chú thích của figure. -->
+        <figcaption>Hình minh họa (thay đường dẫn ảnh bằng ảnh của bạn).</figcaption>
+      </figure>
+    </section>
+
+    <section id="the-html">
+      <h2>Một số phần tử thường dùng</h2>
+
+      <!-- article: nội dung tương đối độc lập, có thể tái sử dụng/phân phối. -->
+      <article class="info-card">
+        <h3>Thẻ tiêu đề</h3>
+        <p>Dùng h1 đến h6 theo thứ bậc tiêu đề, không chỉ theo kích thước chữ.</p>
+
+        <!-- code đánh dấu mã; pre giữ nguyên khoảng trắng và xuống dòng. -->
+        <pre><code>&lt;h1&gt;Tiêu đề chính&lt;/h1&gt;
+&lt;p&gt;Một đoạn văn.&lt;/p&gt;</code></pre>
+      </article>
+
+      <!-- aside: nội dung phụ có liên quan đến phần chính. -->
+      <aside>
+        <p>Ghi nhớ: HTML là cấu trúc, CSS là trình bày, JavaScript là tương tác.</p>
+      </aside>
+    </section>
+
+    <section id="form-demo">
+      <h2>Ví dụ form</h2>
+
+      <!-- form gom các trường và gửi dữ liệu đến endpoint qua method. -->
+      <!-- Demo này không gửi server; action cần thay bằng file PHP xử lý thật. -->
+      <form action="process.php" method="post">
+        <!-- label for phải khớp id input để tăng khả năng truy cập. -->
+        <label for="fullname">Họ tên</label>
+
+        <!-- name là tên khóa gửi đi; required bật kiểm tra bắt buộc phía trình duyệt. -->
+        <input id="fullname" name="fullname" type="text" required>
+
+        <label for="email">Email</label>
+        <!-- type=email hỗ trợ kiểm tra định dạng email cơ bản, không xác minh email tồn tại. -->
+        <input id="email" name="email" type="email" required>
+
+        <!-- button type=submit gửi form; khai báo type rõ ràng để tránh nhầm. -->
+        <button type="submit">Gửi thông tin</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- footer: thông tin cuối trang như bản quyền/liên hệ. -->
+  <footer>
+    <p>&copy; 2026 — Trang học HTML</p>
+  </footer>
+</body>
+</html>

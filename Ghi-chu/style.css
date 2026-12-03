@@ -1,0 +1,112 @@
+/* CSS dùng để định dạng giao diện HTML; selector chọn phần tử cần áp dụng. */
+
+/* :root chứa biến CSS dùng lại trên toàn trang. */
+:root {
+  --color-text: #20242a;       /* Màu chữ chính */
+  --color-primary: #225b91;   /* Màu nhấn */
+  --color-background: #f4f7fb;/* Màu nền */
+  --color-border: #dce4ed;    /* Màu đường viền */
+}
+
+/* box-sizing giúp width/height tính luôn padding và border. */
+* {
+  box-sizing: border-box;
+}
+
+/* body là vùng nội dung hiển thị; đặt font và màu mặc định. */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.65;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+/* Header trang: căn nội dung, tạo nền và khoảng cách. */
+.site-header {
+  padding: 24px;
+  background: #163b63;
+  color: white;
+}
+
+/* Nav ul: bỏ dấu đầu dòng và dùng Flexbox xếp menu ngang. */
+.site-header nav ul {
+  display: flex;
+  flex-wrap: wrap; /* Cho phép xuống hàng trên màn nhỏ */
+  gap: 18px;
+  list-style: none;
+  padding: 0;
+}
+
+/* Link menu có màu tương phản với nền header. */
+.site-header a {
+  color: white;
+}
+
+/* main giới hạn chiều rộng và căn giữa trang. */
+main {
+  width: min(100% - 32px, 1000px);
+  margin: 28px auto;
+}
+
+/* section tạo vùng nội dung riêng, cách nhau theo chiều dọc. */
+section {
+  margin-bottom: 32px;
+}
+
+/* Card dùng border, padding và radius để phân tách nội dung. */
+.info-card {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: white;
+}
+
+/* Hình không vượt quá chiều rộng phần tử cha. */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* pre hiển thị code; overflow-x cho phép cuộn nếu dòng dài. */
+pre {
+  padding: 16px;
+  background: #eef2f6;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+/* Form controls chiếm toàn chiều ngang khối và dễ thao tác. */
+input {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  margin: 6px 0 16px;
+  padding: 10px;
+  border: 1px solid #aebdca;
+  border-radius: 6px;
+}
+
+/* Button có trạng thái hover để người dùng nhận biết tương tác. */
+button {
+  padding: 10px 16px;
+  color: white;
+  background: var(--color-primary);
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+}
+button:hover {
+  filter: brightness(1.12);
+}
+
+/* Media query: thay đổi một số quy tắc khi màn hình nhỏ. */
+@media (max-width: 600px) {
+  .site-header {
+    padding: 16px;
+  }
+  main {
+    width: calc(100% - 20px);
+    margin: 14px auto;
+  }
+}
