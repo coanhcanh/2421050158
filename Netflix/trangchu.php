@@ -42,7 +42,7 @@ include 'connect.php';
             on tl.id = ptl.the_loai_id
              where tl.id = '$idTheLoai' limit 5";
             $danhSachPhim = mysqli_query($conn,$sqlPhim);
-            while($phim=mysqli_fetch_array($danhSachPhim)){
+            
         
         ?>
         
@@ -50,6 +50,9 @@ include 'connect.php';
                 <div >
                     <h2><?php echo $theLoai['ten_the_loai'] ?></h2>
                 </div>
+                <?php
+                    while($phim=mysqli_fetch_array($danhSachPhim)){
+                ?>
                 <div class="danh-sach-the-loai">
                     <div class="phim">
                         <?php

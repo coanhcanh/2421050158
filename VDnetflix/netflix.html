@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="netflix.css">
+</head>
+<body>
+    <header>
+        <nav class="danh-muc">
+            <ul class="danh-sach-muc">
+                <img class="logo" src="anh/logo.svg">
+                <li class="muc dang-chon"><a class="lien-ket-muc" href="">Trang chủ</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="">Nhân vật</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="">Series</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="">Phim</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="">Mới & Phổ biến</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="">Netflix của tôi</a></li>
+                <li class="muc"><a class="lien-ket-muc" href="">Duyệt tìm theo ngôn ngữ</a></li>
+            </ul>
+        </nav>
+        <div class="chuc-nang">
+            <div class="tim-kiem"></div>
+            <div class="thong-tin">
+                <img class="avata" src="anh/tre-em.jpg" alt="">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div onclick="xemTrailer()" class="banner">
+            <img class="banner-anh" src="anh/banner.jpg" alt="">
+        </div>
+        <div style="display: none" class="banner">
+            <iframe class="banner-anh" src="https://www.youtube.com/embed/bssQnmgQQxE?si=jDQOockYi2kG0G5w" 
+            title="YouTube video player" frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        
+        <div class="danh-sach-the-loai">
+            <div class="the-loai">
+                <div class="ten-the-loai">
+                    <h2>Có thể bạn chưa xem</h2>
+                </div>
+                <div class="danh-sach-phim">
+                    <div class="phim">
+                        <img src="anh/theLoai1/poster1.webp" class="phim-poster" onclick="chonPhim(1,1)"></img>
+                        <img src="anh/theLoai1/poster2.webp" class="phim-poster" onclick="chonPhim(1,2)"></img>
+                        <img src="anh/theLoai1/poster3.webp" class="phim-poster" onclick="chonPhim(1,3)"></img>
+                        <img src="anh/theLoai1/poster4.webp" class="phim-poster" onclick="chonPhim(1,4)"></img>
+                        <img src="anh/theLoai1/poster5.webp" class="phim-poster" onclick="chonPhim(1,5)"></img>
+                    </div>
+                </div>
+
+                <div class="ten-the-loai">
+                    <h2>Phim hài hước</h2>
+                </div>
+                <div class="danh-sach-phim">
+                    <div class="phim">
+                        <img src="anh/theLoai2/poster1.webp" class="phim-poster" onclick="chonPhim(2,1)"></img>
+                        <img src="anh/theLoai2/poster2.webp" class="phim-poster" onclick="chonPhim(2,2)"></img>
+                        <img src="anh/theLoai2/poster3.webp" class="phim-poster" onclick="chonPhim(2,3)"></img>
+                        <img src="anh/theLoai2/poster4.webp" class="phim-poster" onclick="chonPhim(2,4)"></img>
+                        <img src="anh/theLoai2/poster5.webp" class="phim-poster" onclick="chonPhim(2,5)"></img>
+                    </div>
+                </div>
+
+                <div class="ten-the-loai">
+                    <h2>Hoạt hình</h2>
+                </div>
+                <div class="danh-sach-phim">
+                    <div class="phim">
+                        <img src="anh/theLoai3/poster1.webp" class="phim-poster" onclick="chonPhim(3,1)"></img>
+                        <img src="anh/theLoai3/poster2.webp" class="phim-poster" onclick="chonPhim(3,2)"></img>
+                        <img src="anh/theLoai3/poster3.webp" class="phim-poster" onclick="chonPhim(3,3)"></img>
+                        <img src="anh/theLoai3/poster4.webp" class="phim-poster" onclick="chonPhim(3,4)"></img>
+                        <img src="anh/theLoai3/poster5.webp" class="phim-poster" onclick="chonPhim(3,5)"></img>
+                    </div>
+                </div>
+
+                <div class="ten-the-loai">
+                    <h2>Mọi người đang xem</h2>
+                </div>
+                <div class="danh-sach-phim">
+                    <div class="phim">
+                        <img src="anh/theLoai4/poster1.webp" class="phim-poster" onclick="chonPhim(4,1)"></img>
+                        <img src="anh/theLoai4/poster2.webp" class="phim-poster" onclick="chonPhim(4,2)"></img>
+                        <img src="anh/theLoai4/poster3.webp" class="phim-poster" onclick="chonPhim(4,3)"></img>
+                        <img src="anh/theLoai4/poster4.webp" class="phim-poster" onclick="chonPhim(4,4)"></img>
+                        <img src="anh/theLoai4/poster5.webp" class="phim-poster" onclick="chonPhim(4,5)"></img>
+                    </div>
+                </div>
+
+                <div class="ten-the-loai">
+                    <h2>Top 10 phim Trẻ em tại Việt Nam hôm nay</h2>
+                </div>
+                <div class="danh-sach-phim">
+                    <div class="phim">
+                        <img src="anh/theLoai5/poster1.webp" class="phim-poster" onclick="chonPhim(5,1)"></img>
+                        <img src="anh/theLoai5/poster2.webp" class="phim-poster" onclick="chonPhim(5,2)"></img>
+                        <img src="anh/theLoai5/poster3.webp" class="phim-poster" onclick="chonPhim(5,3)"></img>
+                        <img src="anh/theLoai5/poster4.webp" class="phim-poster" onclick="chonPhim(5,4)"></img>
+                        <img src="anh/theLoai5/poster5.webp" class="phim-poster" onclick="chonPhim(5,5)"></img>
+                    </div>
+                </div>
+
+                <div class="ten-the-loai">
+                    <h2>Giáo dục và giải trí</h2>
+                </div>
+                <div class="danh-sach-phim">
+                    <div class="phim">
+                        <img src="anh/theLoai6/poster1.webp" class="phim-poster" onclick="chonPhim(6,1)"></img>
+                        <img src="anh/theLoai6/poster2.webp" class="phim-poster" onclick="chonPhim(6,2)"></img>
+                        <img src="anh/theLoai6/poster3.webp" class="phim-poster" onclick="chonPhim(6,3)"></img>
+                        <img src="anh/theLoai6/poster4.webp" class="phim-poster" onclick="chonPhim(6,4)"></img>
+                        <img src="anh/theLoai6/poster5.webp" class="phim-poster" onclick="chonPhim(6,5)"></img>
+                    </div>
+                </div>
+
+                <div class="ten-the-loai">
+                    <h2>Nhân vật</h2>
+                </div>
+                <div class="danh-sach-nhan-vat">
+                    <div class="phim">
+                        <img src="anh/nhanVat/nv1.jpg" class="nhan-vat"></img>
+                        <img src="anh/nhanVat/nv2.jpg" class="nhan-vat"></img>
+                        <img src="anh/nhanVat/nv3.jpg" class="nhan-vat"></img>
+                        <img src="anh/nhanVat/nv4.jpg" class="nhan-vat"></img>
+                        <img src="anh/nhanVat/nv5.jpg" class="nhan-vat"></img>
+                        <img src="anh/nhanVat/nv6.jpg" class="nhan-vat"></img>
+                        <img src="anh/nhanVat/nv7.jpg" class="nhan-vat"></img>
+                    </div>
+                </div>            
+                <div class="ket-trang">
+                    <div>
+                        <ul class="cot">
+                            <li class="muc"><a class="lien-ket-muc" href="">Mô tả âm thanh</a></li>
+                            <li class="muc"><a class="lien-ket-muc" href="">Việc làm</a></li>
+                            <li class="muc"><a class="lien-ket-muc" href="">Tùy chọn cookie</a></li>
+                            <li class="muc"><a class="lien-ket-muc" href="">1997-2026 Netflix,Inc.</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul class="cot">
+                            <li class="muc"><a class="lien-ket-muc" href="">Thẻ quà tặng</a></li>
+                            <li class="muc"><a class="lien-ket-muc" href="">Điều khoản sử dụng</a></li>
+                            <li class="muc"><a class="lien-ket-muc" href="">Thông tin doanh nghiệp</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div>
+                        <ul class="cot">
+                            <li class="muc"><a class="lien-ket-muc" href="">Trung tâm đa phương tiện</a></li>
+                            <li class="muc"><a class="lien-ket-muc" href="">Quyền riêng tư</a></li>
+                            <li class="muc"><a class="lien-ket-muc" href="">Liên hệ với chúng tôi</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div>
+                        <ul class="cot">
+                            <li class="muc"><a class="lien-ket-muc" href="">Quan hệ với nhà đầu tư</a></li>
+                            <li class="muc"><a class="lien-ket-muc" href="">Thông báo pháp lý</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>            
+        </div>
+        
+    </main>
+    <script src="script.js">
+    
+    </script>
+</body>
+</html>
